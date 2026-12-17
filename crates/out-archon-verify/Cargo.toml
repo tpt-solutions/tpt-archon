@@ -27,7 +27,7 @@ description = "Verification harness for tpt-archon: eidos structural invariants,
 tpt-archon-core = { path = "../tpt-archon-core", default-features = false }
 
 tpt-eidos-verifier = "0.2.0"
-tpt-telos-verifier = "0.1.1"
+tpt-telos-verifier = "0.2.0"
 tpt-telos-ir = "0.1.1"
 tpt-telos-parser = "0.1.1"
 tpt-gpu-ir-spec = "0.1.0"
